@@ -1,0 +1,52 @@
+{
+  "enabled": {
+    "description": "启用拍一拍回应",
+    "type": "bool",
+    "default": true
+  },
+  "platforms": {
+    "description": "生效平台前缀（UMO 第一段）",
+    "type": "list",
+    "default": ["ChangXiABN"],
+    "items": {"type": "string"},
+    "hint": "留空=所有平台。"
+  },
+  "delay_seconds": {
+    "description": "被拍后等待秒数",
+    "type": "int",
+    "default": 15
+  },
+  "reply_text": {
+    "description": "沉默后发送的文本",
+    "type": "text",
+    "default": "hyw"
+  },
+  "cancel_on_user_message": {
+    "description": "拍人者发消息时取消 hyw",
+    "type": "bool",
+    "default": true
+  },
+  "enable_group": {
+    "description": "群聊生效",
+    "type": "bool",
+    "default": true
+  },
+  "enable_private": {
+    "description": "私聊生效",
+    "type": "bool",
+    "default": true
+  },
+  "ignore_users": {
+    "description": "忽略的拍人者 QQ",
+    "type": "list",
+    "default": [],
+    "items": {"type": "string"}
+  },
+  "ignore_groups": {
+    "description": "忽略的群号",
+    "type": "list",
+    "default": [],
+    "items": {"type": "string"},
+    "hint": "这些群里被拍也不会回 hyw。"
+  }
+}

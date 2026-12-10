@@ -1,0 +1,64 @@
+# AstrBot 自用插件集
+
+本仓库只收录 **EsHEX6227 自研/维护** 的 AstrBot 插件源码。第三方插件不复制代码，只在下方清单中标注作者、许可证与来源，避免误分发。
+
+## 自研插件
+
+| 插件 | 版本 | 状态 | 说明 | License |
+|---|---|---|---|---|
+| `astrbot_plugin_group_identity` | 0.1.0 | 启用 | 注入 bot 自身群身份、发送者身份和管理能力 | MIT |
+| `astrbot_plugin_identity_deduction` | 0.1.0 | 启用 | 跨会话共享自我、全局近期对话、Obsidian 长期记忆 | MIT |
+| `astrbot_plugin_poke_back` | 0.1.0 | 启用 | 被拍一拍 15 秒后回 hyw，可忽略指定群 | MIT |
+| `astrbot_plugin_no_wording_critique` | 0.1.0 | 启用 | 发送前过滤“这句/这词”式用词点评 | MIT |
+| `astrbot_plugin_shared_self` | 1.0.0 | 停用 | 跨会话共享身份、状态与可编辑记忆 | MIT |
+| `astrbot_plugin_HereIm` | 1.0.0 | 停用 | 网络变化时自动向白名单会话发送提醒 | MIT |
+
+## 安装
+
+把 `plugins/<插件目录>` 复制到 AstrBot 的 `data/plugins/`，重启后端，在插件配置里填写对应参数。
+
+## License
+
+本仓库自研代码使用 MIT License，见根目录 `LICENSE`；每个插件目录也附了一份 `LICENSE`。
+
+## 第三方插件
+
+以下只做清单记录，**代码不在本仓库**。各插件版权归原作者，许可证以原项目为准。
+
+| 插件 | 作者 | 许可证 | 状态 |
+|---|---|---|---|
+| `astrbot_plugin_anima_master` | YayiMiko | MIT | 停用 |
+| `astrbot_plugin_anti_revoke` | Foolllll | mit | 启用 |
+| `astrbot_plugin_chat_polisher` | cyilin | 未声明 | 停用 |
+| `astrbot_plugin_conversa` | 柯尔 | 未声明 | 停用 |
+| `astrbot_plugin_disaster_warning` | DBJD-CR & Aloys233 & Kimi & Gemini & Claude & GPT | mit | 停用 |
+| `astrbot_plugin_gpt_sovits` | Zhalslar | mit | 停用 |
+| `astrbot_plugin_group_chat_plus` | Him666233 | mit | 启用 |
+| `astrbot_plugin_human_chat_quality` | chengzhi-c | mit | 启用 |
+| `astrbot_plugin_instant_memo` | kitsuneimomo | MIT | 停用 |
+| `astrbot_plugin_life_assistant` | Aemeath | 未声明 | 停用 |
+| `astrbot_plugin_livingmemory` | lxfight | mit | 停用 |
+| `astrbot_plugin_local_reminiscence` | olozhika | mit | 停用 |
+| `astrbot_plugin_majsoul_stats` | killer-qert | mit | 停用 |
+| `astrbot_plugin_maomao_find_chicken` | YuJieABN | 未声明 | 停用 |
+| `astrbot_plugin_memora_connect` | qa296 | 未声明 | 停用 |
+| `astrbot_plugin_memos_integrator` | zz6zz666 | mit | 停用 |
+| `astrbot_plugin_mmx_cli_tool` | piexian | mit | 停用 |
+| `astrbot_plugin_note_sift` | OldSun | MIT | 启用 |
+| `astrbot_plugin_pixiv_yuki` | NightDust981989 & xueelf | mit | 停用 |
+| `astrbot_plugin_private_companion` | menglimi | 未声明 | 停用 |
+| `astrbot_plugin_proactive_chat` | DBJD-CR & Gemini & Kimi & GPT | mit | 停用 |
+| `astrbot_plugin_proactive_poke` | suwako | MIT | 停用 |
+| `astrbot_plugin_psychological` | 黑 | mit | 停用 |
+| `astrbot_plugin_qq_group_daily_analysis` | SXP-Simon | MIT | 停用 |
+| `astrbot_plugin_qqadmin` | 饰乐 | mit | 启用 |
+| `astrbot_plugin_scinderbook` | YuJieABN | MIT | 启用 |
+| `astrbot_plugin_self_learning` | NickMo, EterUltimate | mit | 启用 |
+| `astrbot_plugin_simple_long_memory` | piexian | mit | 停用 |
+| `astrbot_plugin_tattle` | AlanBacker | MIT | 停用 |
+| `astrbot_plugin_wanna_be_human` | SIiOC | mit | 启用 |
+| `astrbot_sowing_discord` | Anka | MIT | 启用 |
+| `plugin_upload_mqyyzgoa` | - | 未声明 | 停用 |
+| `tts_sanitizer` | 柯尔 | mit | 停用 |
+
+完整安装清单也见 [`INVENTORY.md`](INVENTORY.md)。

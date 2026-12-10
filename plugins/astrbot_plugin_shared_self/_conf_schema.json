@@ -1,0 +1,98 @@
+{
+  "enabled": {
+    "description": "启用共享自我",
+    "type": "bool",
+    "default": true
+  },
+  "platforms": {
+    "description": "生效的平台前缀（UMO 第一段）",
+    "type": "list",
+    "default": ["ChangXiABN"],
+    "items": { "type": "string" },
+    "hint": "留空=所有平台；cron 永远跳过。"
+  },
+  "owner_ids": {
+    "description": "可编辑记忆的 QQ 号",
+    "type": "list",
+    "default": [],
+    "items": { "type": "string" },
+    "hint": "留空则使用 AstrBot 全局 admins_id。"
+  },
+  "constitution": {
+    "description": "自我宪法（身份/价值观/底线）",
+    "type": "text",
+    "default": "我是常欷，同一个我，不分群聊/私聊/面对谁。\n我记得跨会话的事，但不会把一个人的私事说给另一个人。\n不确定就承认不确定，不编造记忆。"
+  },
+  "state_text": {
+    "description": "当前状态（目标/情绪/未闭环，每行一条）",
+    "type": "text",
+    "default": ""
+  },
+  "memory_text": {
+    "description": "共享记忆（每行一条，可写 范围|内容）",
+    "type": "text",
+    "default": "all|主人叫何怨泽\nall|郁洁和常欷是同一个人，只是不同平台上的名字",
+    "hint": "范围：all / owner / group / private / group:<群号> / user:<QQ号>。不写范围默认 all。"
+  },
+  "memory_limit": {
+    "description": "每轮最多注入几条记忆",
+    "type": "int",
+    "default": 10
+  },
+  "inject_chars": {
+    "description": "每轮注入总字数上限",
+    "type": "int",
+    "default": 1200
+  },
+  "auto_memory_text": {
+    "description": "每日 04:00 自动整理的记忆（可编辑）",
+    "type": "text",
+    "default": "",
+    "hint": "插件每天整理后写到这里；也可以手动改。格式同 memory_text。"
+  },
+  "auto_memory_max_lines": {
+    "description": "自动记忆最多保留条数",
+    "type": "int",
+    "default": 40
+  },
+  "daily_reset_enabled": {
+    "description": "每天 04:00 整理记忆并开新会话",
+    "type": "bool",
+    "default": true
+  },
+  "daily_reset_hour": {
+    "description": "每日重置小时（24h）",
+    "type": "int",
+    "default": 4
+  },
+  "daily_reset_max_chars": {
+    "description": "每次整理读取的对话字数上限",
+    "type": "int",
+    "default": 8000
+  },
+  "archive_enabled": {
+    "description": "每天自动归档一次会话",
+    "type": "bool",
+    "default": true
+  },
+  "archive_hour": {
+    "description": "归档时间（小时，24h）",
+    "type": "int",
+    "default": 3
+  },
+  "archive_keep_days": {
+    "description": "归档保留天数",
+    "type": "int",
+    "default": 7
+  },
+  "archive_active_days": {
+    "description": "导出最近多少天活跃的会话",
+    "type": "int",
+    "default": 1
+  },
+  "archive_dir": {
+    "description": "归档目录",
+    "type": "text",
+    "default": "C:\\Users\\17478\\Desktop\\EsYJWork\\YJObsidian\\归档\\conversations"
+  }
+}

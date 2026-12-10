@@ -1,0 +1,14 @@
+{
+  "enabled": {
+    "description": "启用发送前用词点评过滤",
+    "type": "bool",
+    "default": true
+  },
+  "platforms": {
+    "description": "生效平台前缀",
+    "type": "list",
+    "default": [],
+    "items": {"type": "string"},
+    "hint": "留空=所有平台。"
+  }
+}

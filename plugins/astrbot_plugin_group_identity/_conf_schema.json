@@ -1,0 +1,24 @@
+{
+  "enabled": {
+    "description": "启用群身份注入",
+    "type": "bool",
+    "default": true
+  },
+  "platforms": {
+    "description": "生效平台前缀",
+    "type": "list",
+    "default": ["ChangXiABN"],
+    "items": {"type": "string"},
+    "hint": "留空=所有平台。"
+  },
+  "cache_ttl_seconds": {
+    "description": "群成员身份缓存秒数",
+    "type": "int",
+    "default": 300
+  },
+  "inject_capabilities": {
+    "description": "注入当前身份可做的事",
+    "type": "bool",
+    "default": true
+  }
+}

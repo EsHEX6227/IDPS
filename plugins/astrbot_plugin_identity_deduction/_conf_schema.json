@@ -1,0 +1,91 @@
+{
+  "enabled": {
+    "description": "启用 Identity Deduction",
+    "type": "bool",
+    "default": true
+  },
+  "vault_path": {
+    "description": "Obsidian 仓库路径",
+    "type": "text",
+    "default": "C:\\Users\\17478\\Desktop\\ChangXiOBS"
+  },
+  "platforms": {
+    "description": "生效平台前缀（UMO 第一段）",
+    "type": "list",
+    "default": ["ChangXiABN"],
+    "items": {"type": "string"},
+    "hint": "留空=所有平台；cron 跳过。"
+  },
+  "global_stream_enabled": {
+    "description": "向每个会话注入全局近期对话",
+    "type": "bool",
+    "default": true
+  },
+  "global_stream_turns": {
+    "description": "全局近期对话注入条数",
+    "type": "int",
+    "default": 20
+  },
+  "global_stream_chars": {
+    "description": "全局近期对话注入字数上限",
+    "type": "int",
+    "default": 4000
+  },
+  "global_include_private_in_group": {
+    "description": "群聊请求也包含私聊原文",
+    "type": "bool",
+    "default": true,
+    "hint": "这是“无会话隔离”的代价；关闭后私聊内容不会进入群聊请求。"
+  },
+  "memory_inject_items": {
+    "description": "每轮注入的长期记忆条数",
+    "type": "int",
+    "default": 8
+  },
+  "memory_inject_chars": {
+    "description": "长期记忆注入字数上限",
+    "type": "int",
+    "default": 2000
+  },
+  "daily_summary_hour": {
+    "description": "每日整理小时（24h）",
+    "type": "int",
+    "default": 4
+  },
+  "raw_turn_retention_days": {
+    "description": "原始 turns 保留天数",
+    "type": "int",
+    "default": 30
+  },
+  "auto_summary_enabled": {
+    "description": "每日自动生成情节/事实记忆",
+    "type": "bool",
+    "default": true
+  },
+  "summary_backend": {
+    "description": "摘要后端：local / raw",
+    "type": "string",
+    "default": "local",
+    "hint": "local 走本机 Ollama；raw 只存原文摘要；不会使用云端模型。"
+  },
+  "local_summary_url": {
+    "description": "本地 Ollama 地址",
+    "type": "text",
+    "default": "http://127.0.0.1:11434"
+  },
+  "local_summary_model": {
+    "description": "本地摘要模型",
+    "type": "text",
+    "default": "qwen2.5:1.5b-instruct"
+  },
+  "local_summary_timeout": {
+    "description": "本地摘要超时（秒）",
+    "type": "int",
+    "default": 120
+  },
+  "backfill_on_start": {
+    "description": "首次启动回填 AstrBot 最近对话",
+    "type": "bool",
+    "default": true
+  }
+}
