@@ -1,7 +1,7 @@
 name: astrbot_plugin_group_identity
 display_name: 群身份感知
-desc: 在群聊 LLM 请求中注入 bot 自己的群身份、当前发送者的群身份和可执行管理能力。
+desc: 在群聊 LLM 请求里注入 bot 自己的群身份、当前发言者身份和管理权限，避免认错群主。
 version: 0.1.0
 author: EsHEX6227
 license: AGPL-3.0
-astrbot_version: ">=4.30,<5"
+astrbot_version: '>=4.30,<5'

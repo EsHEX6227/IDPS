@@ -1,8 +1,8 @@
 name: astrbot_plugin_HereIm
 display_name: HereIM
-desc: 网络变化时自动向白名单会话发送"实例已部署于某地"。不调用大模型，不注入提示词，事件驱动不轮询。
+desc: 网络恢复或变化时，向白名单会话自动发一条可达提醒。
 version: 1.0.0
 author: EsHEX6227
 license: AGPL-3.0
-repo: ""
-astrbot_version: ">=4.23,<5"
+repo: ''
+astrbot_version: '>=4.23,<5'

@@ -1,8 +1,8 @@
 name: astrbot_plugin_shared_self
 display_name: 共享自我
-desc: 跨会话共享身份、状态与可编辑记忆；不合并原始聊天记录。记忆直接存在插件设置里，可随时改。
+desc: 跨会话共享身份、状态和可编辑记忆，不合并原始聊天记录。
 version: 1.0.0
 author: EsHEX6227
 license: AGPL-3.0
-repo: ""
-astrbot_version: ">=4.24,<5"
+repo: ''
+astrbot_version: '>=4.24,<5'

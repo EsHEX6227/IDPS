@@ -10,13 +10,13 @@ IDPS（Identity Deduction Plugin Suite）是一组围绕 **自我同一性、长
 
 | 插件 | 版本 | 状态 | 说明 | License |
 |---|---|---|---|---|
-| `astrbot_plugin_group_identity` | 0.1.0 | 启用 | 注入 bot 自身群身份、发送者身份和管理能力 | MIT |
-| `astrbot_plugin_identity_deduction` | 0.1.0 | 启用 | 跨会话共享自我、全局近期对话、Obsidian 长期记忆 | MIT |
-| `astrbot_plugin_poke_back` | 0.1.0 | 启用 | 被拍一拍 15 秒后回 hyw，可忽略指定群 | MIT |
-| `astrbot_plugin_no_wording_critique` | 0.1.0 | 启用 | 发送前过滤“这句/这词”式用词点评 | MIT |
-| `astrbot_plugin_shared_self` | 1.0.0 | 停用 | 跨会话共享身份、状态与可编辑记忆 | MIT |
-| `astrbot_plugin_dsh_remote` | 1.2.2 | 停用 | 从 QQ 远程控制本机 DeepSeek Harness 执行任务 | MIT |
-| `astrbot_plugin_HereIm` | 1.0.0 | 停用 | 网络变化时自动向白名单会话发送提醒 | MIT |
+| `astrbot_plugin_group_identity` | 0.1.0 | 启用 | 在群聊 LLM 请求里注入 bot 自己的群身份、当前发言者身份和管理权限，避免认错群主。 | AGPL-3.0 |
+| `astrbot_plugin_identity_deduction` | 0.1.0 | 启用 | 跨会话维持同一个自我，注入近期群聊和 Obsidian 长期记忆。 | AGPL-3.0 |
+| `astrbot_plugin_poke_back` | 0.1.0 | 启用 | 被拍一拍后等 15 秒，没人接话就回一句 hyw。 | AGPL-3.0 |
+| `astrbot_plugin_no_wording_critique` | 0.1.0 | 启用 | 在发送前删掉“这句/这词”这类评价对方用词的话。 | AGPL-3.0 |
+| `astrbot_plugin_shared_self` | 1.0.0 | 停用 | 跨会话共享身份、状态和可编辑记忆，不合并原始聊天记录。 | AGPL-3.0 |
+| `astrbot_plugin_dsh_remote` | 1.2.2 | 停用 | 用 QQ 远程控制本机 DeepSeek Harness 执行任务并回传进度。 | AGPL-3.0 |
+| `astrbot_plugin_HereIm` | 1.0.0 | 停用 | 网络恢复或变化时，向白名单会话自动发一条可达提醒。 | AGPL-3.0 |
 
 ## 安装
 
