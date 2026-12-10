@@ -11,6 +11,7 @@
 | `astrbot_plugin_poke_back` | 0.1.0 | 启用 | 被拍一拍 15 秒后回 hyw，可忽略指定群 | MIT |
 | `astrbot_plugin_no_wording_critique` | 0.1.0 | 启用 | 发送前过滤“这句/这词”式用词点评 | MIT |
 | `astrbot_plugin_shared_self` | 1.0.0 | 停用 | 跨会话共享身份、状态与可编辑记忆 | MIT |
+| `astrbot_plugin_dsh_remote` | 1.2.2 | 停用 | 从 QQ 远程控制本机 DeepSeek Harness 执行任务 | MIT |
 | `astrbot_plugin_HereIm` | 1.0.0 | 停用 | 网络变化时自动向白名单会话发送提醒 | MIT |
 
 ## 安装
