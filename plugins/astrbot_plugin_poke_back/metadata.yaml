@@ -3,5 +3,5 @@ display_name: 拍一拍 · hyw
 desc: 被拍一拍后等 15 秒；期间拍人者发消息就取消，沉默则回一句 hyw。
 version: 0.1.0
 author: EsHEX6227
-license: MIT
+license: AGPL-3.0
 astrbot_version: ">=4.30,<5"

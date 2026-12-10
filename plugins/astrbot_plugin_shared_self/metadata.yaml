@@ -3,6 +3,6 @@ display_name: 共享自我
 desc: 跨会话共享身份、状态与可编辑记忆；不合并原始聊天记录。记忆直接存在插件设置里，可随时改。
 version: 1.0.0
 author: EsHEX6227
-license: MIT
+license: AGPL-3.0
 repo: ""
 astrbot_version: ">=4.24,<5"

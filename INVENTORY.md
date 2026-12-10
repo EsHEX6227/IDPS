@@ -9,13 +9,13 @@
 | `astrbot_plugin_chat_polisher` | 1.5.0 | cyilin | 未声明 | 停用 | 第三方 | https://github.com/cyilin36/astrbot_plugin_chat_polisher |
 | `astrbot_plugin_conversa` | 3.1.0 | 柯尔 | 未声明 | 停用 | 第三方 | https://github.com/Luna-channel/astrbot_plugin_Conversa |
 | `astrbot_plugin_disaster_warning` | v1.6.0-beta.1 | DBJD-CR & Aloys233 & Kimi & Gemini & Claude & GPT | mit | 停用 | 第三方 | https://github.com/DBJD-CR/astrbot_plugin_disaster_warning |
-| `astrbot_plugin_dsh_remote` | 1.2.2 | EsHEX6227 | MIT | 停用 | 自研 | https://github.com/EsHEX6227/astrbot_plugin_dsh_remote |
+| `astrbot_plugin_dsh_remote` | 1.2.2 | EsHEX6227 | AGPL-3.0 | 停用 | 自研 | https://github.com/EsHEX6227/astrbot_plugin_dsh_remote |
 | `astrbot_plugin_gpt_sovits` | v3.1.0 | Zhalslar | mit | 停用 | 第三方 | https://github.com/Zhalslar/astrbot_plugin_GPT_SoVITS |
 | `astrbot_plugin_group_chat_plus` | V1.2.3.hotfix.2 | Him666233 | mit | 启用 | 第三方 | https://github.com/Him666233/astrbot_plugin_group_chat_plus |
-| `astrbot_plugin_group_identity` | 0.1.0 | EsHEX6227 | MIT | 启用 | 自研 | - |
-| `astrbot_plugin_HereIm` | 1.0.0 | EsHEX6227 | MIT | 停用 | 自研 | - |
+| `astrbot_plugin_group_identity` | 0.1.0 | EsHEX6227 | AGPL-3.0 | 启用 | 自研 | - |
+| `astrbot_plugin_HereIm` | 1.0.0 | EsHEX6227 | AGPL-3.0 | 停用 | 自研 | - |
 | `astrbot_plugin_human_chat_quality` | 3.3.0 | chengzhi-c | mit | 启用 | 第三方 | https://github.com/chengzhi-c/astrbot_plugin_human_chat_quality |
-| `astrbot_plugin_identity_deduction` | 0.1.0 | EsHEX6227 | MIT | 启用 | 自研 | - |
+| `astrbot_plugin_identity_deduction` | 0.1.0 | EsHEX6227 | AGPL-3.0 | 启用 | 自研 | - |
 | `astrbot_plugin_instant_memo` | 1.3.2 | kitsuneimomo | MIT | 停用 | 第三方 | https://github.com/KitsuneiMomo/astrbot_plugin_instant_memo |
 | `astrbot_plugin_life_assistant` | v1.1.0 | Aemeath | 未声明 | 停用 | 第三方 | https://github.com/Aemeath/astrbot_plugin_life_assistant |
 | `astrbot_plugin_livingmemory` | 2.5.7 | lxfight | mit | 停用 | 第三方 | https://github.com/lxfight-s-Astrbot-Plugins/astrbot_plugin_livingmemory |
@@ -25,19 +25,19 @@
 | `astrbot_plugin_memora_connect` | v0.5.3 | qa296 | 未声明 | 停用 | 第三方 | https://github.com/qa296/astrbot_plugin_memora_connect |
 | `astrbot_plugin_memos_integrator` | v3.0.1 | zz6zz666 | mit | 停用 | 第三方 | https://github.com/zz6zz666/astrbot_plugin_memos_integrator |
 | `astrbot_plugin_mmx_cli_tool` | 0.3.0 | piexian | mit | 停用 | 第三方 | https://github.com/piexian/astrbot_plugin_mmx_cli_tool |
-| `astrbot_plugin_no_wording_critique` | 0.1.0 | EsHEX6227 | MIT | 启用 | 自研 | - |
+| `astrbot_plugin_no_wording_critique` | 0.1.0 | EsHEX6227 | AGPL-3.0 | 启用 | 自研 | - |
 | `astrbot_plugin_note_sift` | v0.2.0 | OldSun | MIT | 启用 | 第三方 | oldsuns/astrbot_plugin_note_sift |
 | `astrbot_plugin_pixiv_yuki` | v1.1.0 | NightDust981989 & xueelf | mit | 停用 | 第三方 | https://github.com/NightDust981989/astrbot_plugin_pixiv_yuki |
-| `astrbot_plugin_poke_back` | 0.1.0 | EsHEX6227 | MIT | 启用 | 自研 | - |
+| `astrbot_plugin_poke_back` | 0.1.0 | EsHEX6227 | AGPL-3.0 | 启用 | 自研 | - |
 | `astrbot_plugin_private_companion` | 6.5.6 | menglimi | 未声明 | 停用 | 第三方 | https://github.com/menglimi/astrbot_plugin_private_companion |
 | `astrbot_plugin_proactive_chat` | v1.2.4 | DBJD-CR & Gemini & Kimi & GPT | mit | 停用 | 第三方 | https://github.com/DBJD-CR/astrbot_plugin_proactive_chat |
 | `astrbot_plugin_proactive_poke` | 1.0.0 | suwako | MIT | 停用 | 第三方 | https://github.com/suwa-ko/astrbot_plugin_proactive_poke |
 | `astrbot_plugin_psychological` | v1.0.0 | 黑 | mit | 停用 | 第三方 | https://github.com/Darkness218/astrbot_plugin_psychological |
 | `astrbot_plugin_qq_group_daily_analysis` | v5.0.5 | SXP-Simon | MIT | 停用 | 第三方 | https://github.com/SXP-Simon/astrbot_plugin_qq_group_daily_analysis |
 | `astrbot_plugin_qqadmin` | v3.4.3 | 饰乐 | mit | 启用 | 第三方 | https://github.com/Zhalstar/astrbot_plugin_qqadmin |
-| `astrbot_plugin_scinderbook` | v0.3.0 | YuJieABN | MIT | 启用 | 第三方 | https://github.com/EsHEX6227/astrbot_plugin_scinderbook |
+| `astrbot_plugin_scinderbook` | v0.3.0 | YuJieABN | AGPL-3.0 | 启用 | 第三方 | https://github.com/EsHEX6227/astrbot_plugin_scinderbook |
 | `astrbot_plugin_self_learning` | 5.0.2 | NickMo, EterUltimate | mit | 启用 | 第三方 | https://github.com/NickCharlie/astrbot_plugin_self_learning |
-| `astrbot_plugin_shared_self` | 1.0.0 | EsHEX6227 | MIT | 停用 | 自研 | - |
+| `astrbot_plugin_shared_self` | 1.0.0 | EsHEX6227 | AGPL-3.0 | 停用 | 自研 | - |
 | `astrbot_plugin_simple_long_memory` | v0.3.4 | piexian | mit | 停用 | 第三方 | https://github.com/piexian/astrbot_plugin_simple_long_memory |
 | `astrbot_plugin_tattle` | v1.2.2 | AlanBacker | MIT | 停用 | 第三方 | https://github.com/AlanBacker/astrbot_plugin_tattle |
 | `astrbot_plugin_wanna_be_human` | 4.1.9 | SIiOC | mit | 启用 | 第三方 | https://github.com/SIiOC/astrbot-plugin-humanizer |

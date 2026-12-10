@@ -3,5 +3,5 @@ display_name: Identity Deduction · 自我同一性
 desc: 跨会话共享身份、全局近期对话与 Obsidian 长期记忆；不做独立服务，只作为 AstrBot 插件运行。
 version: 0.1.0
 author: EsHEX6227
-license: MIT
+license: AGPL-3.0
 astrbot_version: ">=4.30,<5"

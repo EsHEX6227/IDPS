@@ -20,7 +20,9 @@
 
 ## License
 
-本仓库自研代码使用 MIT License，见根目录 `LICENSE`；每个插件目录也附了一份 `LICENSE`。
+本仓库自研代码使用 **GNU Affero General Public License v3.0（AGPL-3.0）**，见根目录 `LICENSE`；每个插件目录也附了一份 `LICENSE`。
+
+> 历史版本若曾以 MIT 发布，其已授予的权利不受影响；本仓库当前版本及后续版本按 AGPL-3.0 分发。
 
 ## 第三方插件
 

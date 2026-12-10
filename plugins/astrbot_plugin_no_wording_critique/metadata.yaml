@@ -3,5 +3,5 @@ display_name: 不点评用词
 desc: 发送前移除“这词你用得不顺手”这类评价对方用词/句式的句子；整条只有点评时直接不发。
 version: 0.1.0
 author: EsHEX6227
-license: MIT
+license: AGPL-3.0
 astrbot_version: ">=4.30,<5"
