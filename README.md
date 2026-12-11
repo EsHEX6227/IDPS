@@ -19,6 +19,22 @@ IDPS（Identity Deduction Plugin Suite）是一组围绕 **自我同一性、长
 | `astrbot_plugin_teaching` | 0.1.0 | 启用 | 用户用 /教学、/总结、/录入 主动教黑话和句式，确认后写入学习库。 | AGPL-3.0 |
 | `astrbot_plugin_HereIm` | 1.0.0 | 停用 | 网络恢复或变化时，向白名单会话自动发一条可达提醒。 | AGPL-3.0 |
 
+## 下载
+
+每个插件现在单独打包成一个 zip，放在 GitHub Releases：
+
+| 插件 | 下载 |
+|---|---|
+| `astrbot_plugin_group_identity` | [下载 astrbot_plugin_group_identity-0.1.0.zip](https://github.com/EsHEX6227/IDPS/releases/latest/download/astrbot_plugin_group_identity-0.1.0.zip) |
+| `astrbot_plugin_identity_deduction` | [下载 astrbot_plugin_identity_deduction-0.1.0.zip](https://github.com/EsHEX6227/IDPS/releases/latest/download/astrbot_plugin_identity_deduction-0.1.0.zip) |
+| `astrbot_plugin_poke_back` | [下载 astrbot_plugin_poke_back-0.1.0.zip](https://github.com/EsHEX6227/IDPS/releases/latest/download/astrbot_plugin_poke_back-0.1.0.zip) |
+| `astrbot_plugin_no_wording_critique` | [下载 astrbot_plugin_no_wording_critique-0.1.0.zip](https://github.com/EsHEX6227/IDPS/releases/latest/download/astrbot_plugin_no_wording_critique-0.1.0.zip) |
+| `astrbot_plugin_shared_self` | [下载 astrbot_plugin_shared_self-1.0.0.zip](https://github.com/EsHEX6227/IDPS/releases/latest/download/astrbot_plugin_shared_self-1.0.0.zip) |
+| `astrbot_plugin_dsh_remote` | [下载 astrbot_plugin_dsh_remote-1.2.2.zip](https://github.com/EsHEX6227/IDPS/releases/latest/download/astrbot_plugin_dsh_remote-1.2.2.zip) |
+| `astrbot_plugin_teaching` | [下载 astrbot_plugin_teaching-0.1.0.zip](https://github.com/EsHEX6227/IDPS/releases/latest/download/astrbot_plugin_teaching-0.1.0.zip) |
+| `astrbot_plugin_HereIm` | [下载 astrbot_plugin_HereIm-1.0.0.zip](https://github.com/EsHEX6227/IDPS/releases/latest/download/astrbot_plugin_HereIm-1.0.0.zip) |
+
+下载后解压到 AstrBot 的 `data/plugins/`，重启后端，再填你自己的路径。
 ## 配置前必看
 
 路径类配置默认留空。下载后请填**你自己的**目录，不要沿用作者的本地路径：
