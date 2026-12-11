@@ -52,7 +52,15 @@ class IdentityDeductionPlugin(Star):
         self._daily_task: asyncio.Task | None = None
         self._backfill_task: asyncio.Task | None = None
 
-        vault = Path(str(self._cfg("vault_path", str(Path.home() / "Desktop" / "ChangXiOBS"))))
+        raw_vault = str(self._cfg("vault_path", "") or "").strip()
+        if raw_vault:
+            vault = Path(raw_vault).expanduser()
+        else:
+            vault = Path(get_astrbot_plugin_data_path()) / PLUGIN_ID / "vault"
+            logger.warning(
+                "[identity_deduction] vault_path 未配置，使用插件数据目录下的临时 vault；"
+                "请在插件配置里填写你自己的 Obsidian 仓库路径。"
+            )
         ensure_vault(vault)
         self.vault = vault
         self.identity = IdentityStore(vault)

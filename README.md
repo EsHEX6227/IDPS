@@ -19,6 +19,15 @@ IDPS（Identity Deduction Plugin Suite）是一组围绕 **自我同一性、长
 | `astrbot_plugin_teaching` | 0.1.0 | 启用 | 用户用 /教学、/总结、/录入 主动教黑话和句式，确认后写入学习库。 | AGPL-3.0 |
 | `astrbot_plugin_HereIm` | 1.0.0 | 停用 | 网络恢复或变化时，向白名单会话自动发一条可达提醒。 | AGPL-3.0 |
 
+## 配置前必看
+
+路径类配置默认留空。下载后请填**你自己的**目录，不要沿用作者的本地路径：
+
+- `astrbot_plugin_identity_deduction.vault_path`：你自己的 Obsidian 仓库
+- `astrbot_plugin_shared_self.archive_dir`：你自己的归档目录
+
+留空时插件会使用 AstrBot 插件数据目录下的临时目录，能跑起来，但不建议长期使用。
+
 ## 安装
 
 把 `plugins/<插件目录>` 复制到 AstrBot 的 `data/plugins/`，重启后端，在插件配置里填写对应参数。

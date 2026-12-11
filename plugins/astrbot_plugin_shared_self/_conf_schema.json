@@ -7,15 +7,21 @@
   "platforms": {
     "description": "生效的平台前缀（UMO 第一段）",
     "type": "list",
-    "default": ["ChangXiABN"],
-    "items": { "type": "string" },
+    "default": [
+      "ChangXiABN"
+    ],
+    "items": {
+      "type": "string"
+    },
     "hint": "留空=所有平台；cron 永远跳过。"
   },
   "owner_ids": {
     "description": "可编辑记忆的 QQ 号",
     "type": "list",
     "default": [],
-    "items": { "type": "string" },
+    "items": {
+      "type": "string"
+    },
     "hint": "留空则使用 AstrBot 全局 admins_id。"
   },
   "constitution": {
@@ -91,8 +97,9 @@
     "default": 1
   },
   "archive_dir": {
-    "description": "归档目录",
+    "description": "聊天记录归档目录（留空则用插件数据目录）",
     "type": "text",
-    "default": "C:\\Users\\17478\\Desktop\\EsYJWork\\YJObsidian\\归档\\conversations"
+    "default": "",
+    "hint": "填你自己的 Obsidian/归档目录；不要填作者的本地路径。"
   }
 }

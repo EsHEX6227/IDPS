@@ -5,15 +5,20 @@
     "default": true
   },
   "vault_path": {
-    "description": "Obsidian 仓库路径",
+    "description": "你自己的 Obsidian 仓库绝对路径（必填）",
     "type": "text",
-    "default": "C:\\Users\\17478\\Desktop\\ChangXiOBS"
+    "default": "",
+    "hint": "下载后请改成你自己的仓库路径，例如 D:\\Obsidian\\MyVault；留空会使用插件数据目录下的临时 vault。"
   },
   "platforms": {
     "description": "生效平台前缀（UMO 第一段）",
     "type": "list",
-    "default": ["ChangXiABN"],
-    "items": {"type": "string"},
+    "default": [
+      "ChangXiABN"
+    ],
+    "items": {
+      "type": "string"
+    },
     "hint": "留空=所有平台；cron 跳过。"
   },
   "global_stream_enabled": {

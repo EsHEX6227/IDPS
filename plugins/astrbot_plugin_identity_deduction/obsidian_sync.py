@@ -76,7 +76,7 @@ def render_home(
         "title: 首页",
         "---",
         "",
-        "# ChangXiOBS · 记忆概览",
+        "# IDPS · 记忆概览",
         "",
         "## 自我",
         "",

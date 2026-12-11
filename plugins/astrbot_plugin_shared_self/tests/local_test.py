@@ -6,7 +6,7 @@ import asyncio
 import importlib
 import sys
 
-sys.path.insert(0, r"C:\Users\17478\Desktop\EsYJBot")
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[3]))
 m = importlib.import_module("astrbot_plugin_shared_self.main")
 
 

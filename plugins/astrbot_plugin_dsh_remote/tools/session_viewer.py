@@ -5,7 +5,7 @@ ledger / state mapping, or the task prompt marker as a fallback. Transcripts are
 read from the zstd session logs via tools/zstd_frames.js (Node 22 has zstd).
 
     python tools/session_viewer.py
-    python tools/session_viewer.py --limit-sessions 8 --out C:\\Users\\17478\\Desktop\\EsYJWork\\sessions.html
+    python tools/session_viewer.py --limit-sessions 8 --out sessions.html
 """
 
 from __future__ import annotations
@@ -261,7 +261,7 @@ details.result pre{white-space:pre-wrap;max-height:280px;overflow:auto;backgroun
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--out", default=str(Path.home() / "Desktop" / "EsYJWork" / "sessions.html"))
+    parser.add_argument("--out", default=str(Path.cwd() / "sessions.html"))
     parser.add_argument("--dsh-home", default=str(DEFAULT_DSH_HOME))
     parser.add_argument("--astrbot-data", default=str(DEFAULT_ASTRBOT_DATA))
     parser.add_argument("--limit-sessions", type=int, default=10)

@@ -161,14 +161,16 @@ class SharedSelfPlugin(Star):
             try:
                 if self._archive_due():
                     db = Path.home() / ".astrbot" / "data" / "data_v4.db"
-                    out = Path(
-                        str(
-                            self._cfg(
-                                "archive_dir",
-                                str(Path.home() / "Desktop" / "EsYJWork" / "YJObsidian" / "归档" / "conversations"),
-                            )
+                    raw_archive = str(self._cfg("archive_dir", "") or "").strip()
+                    if raw_archive:
+                        out = Path(raw_archive).expanduser()
+                    else:
+                        out = (
+                            Path(get_astrbot_plugin_data_path())
+                            / PLUGIN_ID
+                            / "archive"
+                            / "conversations"
                         )
-                    )
                     manifest = await asyncio.to_thread(
                         run_archive,
                         db,
