@@ -50,7 +50,7 @@ def ensure_vault(vault: Path) -> None:
     if not readme.exists():
         atomic_write(
             readme,
-            "# ChangXiOBS\n\n"
+            "# IDPS Obsidian Vault\n\n"
             "Identity Deduction 的长期记忆库。\n\n"
             "- `00-概览/`：首页与统计\n"
             "- `10-自我/`：宪法与状态\n"
