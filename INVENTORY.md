@@ -37,6 +37,7 @@
 | `astrbot_plugin_qqadmin` | v3.4.3 | 饰乐 | mit | 启用 | 第三方 | https://github.com/Zhalstar/astrbot_plugin_qqadmin |
 | `astrbot_plugin_scinderbook` | v0.3.0 | YuJieABN | AGPL-3.0 | 启用 | 第三方 | https://github.com/EsHEX6227/astrbot_plugin_scinderbook |
 | `astrbot_plugin_self_learning` | 5.0.2 | NickMo, EterUltimate | mit | 启用 | 第三方 | https://github.com/NickCharlie/astrbot_plugin_self_learning |
+| `astrbot_plugin_teaching` | 0.1.0 | EsHEX6227 | AGPL-3.0 | 启用 | 自研 | - |
 | `astrbot_plugin_shared_self` | 1.0.0 | EsHEX6227 | AGPL-3.0 | 停用 | 自研 | - |
 | `astrbot_plugin_simple_long_memory` | v0.3.4 | piexian | mit | 停用 | 第三方 | https://github.com/piexian/astrbot_plugin_simple_long_memory |
 | `astrbot_plugin_tattle` | v1.2.2 | AlanBacker | MIT | 停用 | 第三方 | https://github.com/AlanBacker/astrbot_plugin_tattle |

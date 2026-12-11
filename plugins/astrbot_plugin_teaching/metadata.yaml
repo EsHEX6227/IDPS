@@ -1,0 +1,7 @@
+name: astrbot_plugin_teaching
+display_name: 用户教学
+desc: 用 /教学 开始教学，/总结 生成实例总结，/录入 写入 Self Learning 黑话与句式教学库。
+version: 0.1.0
+author: EsHEX6227
+license: AGPL-3.0
+astrbot_version: ">=4.30,<5"

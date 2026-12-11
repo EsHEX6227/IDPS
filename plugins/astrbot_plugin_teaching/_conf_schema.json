@@ -1,0 +1,24 @@
+{
+  "enabled": {
+    "description": "启用用户教学",
+    "type": "bool",
+    "default": true
+  },
+  "allowed_users": {
+    "description": "允许发起教学的用户 QQ",
+    "type": "list",
+    "default": ["1747842973"],
+    "items": {"type": "string"},
+    "hint": "留空表示不限制。"
+  },
+  "session_timeout_minutes": {
+    "description": "教学会话超时分钟",
+    "type": "int",
+    "default": 120
+  },
+  "max_turns": {
+    "description": "单个教学会话最多保留多少条对话",
+    "type": "int",
+    "default": 60
+  }
+}

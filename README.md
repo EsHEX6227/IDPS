@@ -16,6 +16,7 @@ IDPS（Identity Deduction Plugin Suite）是一组围绕 **自我同一性、长
 | `astrbot_plugin_no_wording_critique` | 0.1.0 | 启用 | 在发送前删掉“这句/这词”这类评价对方用词的话。 | AGPL-3.0 |
 | `astrbot_plugin_shared_self` | 1.0.0 | 停用 | 跨会话共享身份、状态和可编辑记忆，不合并原始聊天记录。 | AGPL-3.0 |
 | `astrbot_plugin_dsh_remote` | 1.2.2 | 停用 | 用 QQ 远程控制本机 DeepSeek Harness 执行任务并回传进度。 | AGPL-3.0 |
+| `astrbot_plugin_teaching` | 0.1.0 | 启用 | 用户用 /教学、/总结、/录入 主动教黑话和句式，确认后写入学习库。 | AGPL-3.0 |
 | `astrbot_plugin_HereIm` | 1.0.0 | 停用 | 网络恢复或变化时，向白名单会话自动发一条可达提醒。 | AGPL-3.0 |
 
 ## 安装
